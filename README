@@ -1,0 +1,7 @@
+Activate environment
+
+source venv/bin/activate
+
+Run with
+
+python3 app.py
